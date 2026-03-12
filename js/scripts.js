@@ -16,9 +16,72 @@ const navLinks = document.getElementById('navLinks');
 
 burger.addEventListener('click', () => {
     navLinks.classList.toggle('active_mobile');
-    // Simple toggle for burger spans to form an 'X'
     burger.classList.toggle('toggle');
 });
+
+// Review Slider Logic
+const sliderTrack = document.getElementById('sliderTrack');
+const prevBtn = document.getElementById('prevBtn');
+const nextBtn = document.getElementById('nextBtn');
+const dots = document.querySelectorAll('.dot');
+let currentSlide = 0;
+const totalSlides = 6; 
+
+function updateSlider() {
+    const cards = sliderTrack.querySelectorAll('.review-card-google');
+    if (cards.length === 0) return;
+    
+    const isMobile = window.innerWidth <= 768;
+    // On mobile: each card is 80% wide centered inside the container.
+    // Scroll by the full container width so cards are always perfectly framed.
+    const sliderContainer = sliderTrack.parentElement;
+    const slideWidth = isMobile ? sliderContainer.offsetWidth : cards[0].offsetWidth + 24;
+    sliderTrack.style.transform = `translateX(-${currentSlide * slideWidth}px)`;
+    
+    dots.forEach((dot, index) => {
+        dot.classList.toggle('active', index === currentSlide);
+    });
+}
+
+// Add click listeners to dots
+dots.forEach((dot, index) => {
+    dot.addEventListener('click', () => {
+        currentSlide = index;
+        updateSlider();
+        resetAutoScroll();
+    });
+});
+
+// Auto scroll logic
+let autoScroll = setInterval(() => {
+    currentSlide = (currentSlide + 1) % totalSlides;
+    updateSlider();
+}, 3000);
+
+// Reset auto scroll on manual interaction
+function resetAutoScroll() {
+    clearInterval(autoScroll);
+    autoScroll = setInterval(() => {
+        currentSlide = (currentSlide + 1) % totalSlides;
+        updateSlider();
+    }, 3000);
+}
+
+if (nextBtn) {
+    nextBtn.addEventListener('click', () => {
+        currentSlide = (currentSlide + 1) % totalSlides;
+        updateSlider();
+        resetAutoScroll();
+    });
+}
+
+if (prevBtn) {
+    prevBtn.addEventListener('click', () => {
+        currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+        updateSlider();
+        resetAutoScroll();
+    });
+}
 
 // Add CSS for active_mobile toggle via JS (dynamic)
 const style = document.createElement('style');
@@ -92,4 +155,90 @@ if (contactForm) {
             btn.disabled = false;
         }, 1500);
     });
+}
+
+// Services Show More Logic
+const showMoreBtn = document.getElementById('showMoreSvc');
+const extraSvcs = document.querySelectorAll('.extra-svc');
+
+if (showMoreBtn) {
+    showMoreBtn.addEventListener('click', () => {
+        const isHidden = extraSvcs.length > 0 && extraSvcs[0].style.display === 'none';
+        
+        extraSvcs.forEach((svc, index) => {
+            if (isHidden) {
+                svc.classList.add('reveal');
+                svc.style.display = 'flex';
+                // Add staggered delay for animation
+                svc.style.animationDelay = `${(index % 11) * 0.1}s`;
+            } else {
+                svc.classList.remove('reveal');
+                svc.style.display = 'none';
+                svc.style.animationDelay = '0s';
+            }
+        });
+
+        // Update Button Text and Icon
+        if (isHidden) {
+            showMoreBtn.innerHTML = 'Show Less <i class="ri-arrow-up-s-line"></i>';
+        } else {
+            showMoreBtn.innerHTML = 'Show More <i class="ri-arrow-down-s-line"></i>';
+            const svcSection = document.getElementById('services');
+            if (svcSection) svcSection.scrollIntoView({ behavior: 'smooth' });
+        }
+    });
+}
+
+// Number Counter Animation
+const numbersSection = document.querySelector('.success-numbers');
+const counters = document.querySelectorAll('.counter');
+const floatCounters = document.querySelectorAll('.counter-float');
+
+if (numbersSection) {
+    let started = false;
+    const observer = new IntersectionObserver((entries) => {
+        if (entries[0].isIntersecting && !started) {
+            started = true;
+            
+            // Integer Counters (Services, Customers)
+            counters.forEach(counter => {
+                const target = parseInt(counter.getAttribute('data-target'));
+                const duration = 2000; // 2 seconds
+                const increment = target / (duration / 16);
+                
+                let current = 0;
+                const updateCounter = () => {
+                    current += increment;
+                    if (current < target) {
+                        counter.innerText = Math.ceil(current);
+                        requestAnimationFrame(updateCounter);
+                    } else {
+                        counter.innerText = target;
+                    }
+                };
+                updateCounter();
+            });
+
+            // Float Counters (Rating)
+            floatCounters.forEach(counter => {
+                const target = parseFloat(counter.getAttribute('data-target'));
+                const duration = 2000;
+                const increment = target / (duration / 16);
+                
+                let current = 0;
+                const updateCounter = () => {
+                    current += increment;
+                    if (current < target) {
+                        counter.innerText = current.toFixed(2);
+                        requestAnimationFrame(updateCounter);
+                    } else {
+                        counter.innerText = target.toFixed(2);
+                    }
+                };
+                updateCounter();
+            });
+        }
+    }, { threshold: 0.2 });
+    
+    observer.observe(numbersSection);
 }

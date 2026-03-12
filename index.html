@@ -1,43 +1,65 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mad Mechanic | Professional AC & Car Repair Services</title>
-    <meta name="description" content="Professional AC repair, maintenance, and installation services. Stay cool with Mad Mechanic's expert technicians.">
-    
+    <meta name="description"
+        content="Professional AC repair, maintenance, and installation services. Stay cool with Mad Mechanic's expert technicians.">
+
+    <!-- Add favicons -->
+    <link rel="shortcut icon" href="/images/favicon.png" type="image/x-icon">
+
     <!-- Google Fonts: Outfit & Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
-    
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap"
+        rel="stylesheet">
+
     <!-- Remix Icons -->
     <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
-    
+
     <link rel="stylesheet" href="css/styles.css">
     <script defer src="js/scripts.js"></script>
 </head>
+
 <body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-container">
+            <div class="top-info">
+                <span>Working hours: Monday-Sunday: 9am-10pm</span>
+            </div>
+            <div class="top-contact">
+                <a href="tel:9911962803"><i class="ri-phone-fill"></i> +91 9911962803</a>
+                <a href="#contact"><i class="ri-map-pin-2-fill"></i> Swatantra Nagar, Narela Delhi, 110040</a>
+            </div>
+        </div>
+    </div>
 
     <!-- Header / Navigation -->
     <header class="navbar" id="navbar">
         <div class="container navbar-container">
-            <a href="#" class="logo">
-                <i class="ri-temp-cold-fill"></i>
+            <a href="index.html" class="logo">
+                <div class="logo-icon">
+                    <img src="/images/logo.png" alt="">
+                </div>
                 <span>Mad<span>mechanic</span></span>
             </a>
-            
+
             <nav class="nav-links" id="navLinks">
                 <a href="#hero" class="active">Home</a>
-                <a href="#services">Services</a>
+                <a href="#services">Products & Services</a>
                 <a href="#about">About</a>
-                <a href="#reviews">Testimonials</a>
-                <a href="#contact" class="nav-cta">Book Now</a>
+                <a href="#contact">Contact</a>
             </nav>
 
             <div class="header-actions">
-                <a href="tel:9911962803" class="btn-icon">
-                    <i class="ri-phone-fill"></i>
+                <a href="https://wa.me/919911962803" class="btn btn-nav-whatsapp">
+                    <i class="ri-whatsapp-line"></i> Contact
                 </a>
                 <div class="burger" id="burger">
                     <span></span>
@@ -50,25 +72,36 @@
 
     <!-- Hero Section -->
     <section id="hero" class="hero">
-        <div class="hero-overlay"></div>
+        <div class="hero-bg-graphics">
+            <!-- Geometric shapes and spiral wireframe -->
+            <div class="shape-spiral">
+                <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M256,0C114.615,0,0,114.615,0,256s114.615,256,256,256s256-114.615,256-256S397.385,0,256,0z M256,480 C132.288,480,32,379.712,32,256S132.288,32,256,32s224,100.288,224,224S379.712,480,256,480z"
+                        fill="#f0f0f0" />
+                    <path
+                        d="M256,64c-106.039,0-192,85.961-192,192s85.961,192,192,192s192-85.961,192-192S362.039,64,256,64z M256,416 c-88.366,0-160-71.634-160-160s71.634-160,160-160s160,71.634,160,160S344.366,416,256,416z"
+                        fill="#f5f5f5" />
+                    <circle cx="256" cy="256" r="128" fill="#fafafa" stroke="#eeeeee" stroke-width="1" />
+                    <line x1="256" y1="0" x2="256" y2="512" stroke="#eeeeee" stroke-width="1" />
+                    <line x1="0" y1="256" x2="512" y2="256" stroke="#eeeeee" stroke-width="1" />
+                    <circle cx="256" cy="256" r="2" fill="#ccc" />
+                </svg>
+            </div>
+            <div class="shape-circle shape-1"></div>
+            <div class="shape-circle shape-2"></div>
+            <div class="shape-rect shape-3"></div>
+            <div class="shape-rect shape-4"></div>
+        </div>
+
         <div class="container hero-content">
             <div class="hero-text-area">
-                <span class="badge">Expert AC Solutions</span>
-                <h1>Beat the Heat with <span>Professional</span> AC Repair</h1>
-                <p>Licensed technicians providing 24/7 emergency service, maintenance, and precision installations for your home and office.</p>
+                <h1>Mad mechanic - Air Conditioning Repair Service in Narela, Delhi</h1>
                 <div class="hero-btns">
-                    <a href="#contact" class="btn btn-primary">Book an Appointment <i class="ri-arrow-right-line"></i></a>
-                    <a href="#services" class="btn btn-outline">Explore Services</a>
-                </div>
-                <div class="hero-stats">
-                    <div class="stat-item">
-                        <strong>15+</strong>
-                        <span>Years Exp.</span>
-                    </div>
-                    <div class="stat-item">
-                        <strong>2k+</strong>
-                        <span>Happy Clients</span>
-                    </div>
+                    <a href="https://wa.me/919911962803" class="btn btn-dark-whatsapp">
+                        <i class="ri-whatsapp-line"></i> Contact
+                    </a>
+                    <a href="#services" class="btn btn-light-gray">Explore</a>
                 </div>
             </div>
         </div>
@@ -76,54 +109,123 @@
 
     <!-- Services Section -->
     <section id="services" class="services">
-        <div class="container">
-            <div class="section-header">
-                <h2>Our Premium <span>Services</span></h2>
-                <p>Comprehensive cooling solutions tailored to your specific needs.</p>
-            </div>
-            
-            <div class="services-grid">
-                <!-- Service 1 -->
-                <div class="service-card">
-                    <div class="service-icon"><i class="ri-tools-line"></i></div>
-                    <h3>Fast Repair</h3>
-                    <p>Expert diagnostics and repair for all major AC brands and models.</p>
-                    <a href="#contact" class="learn-more">Get Help <i class="ri-add-line"></i></a>
+        <div class="services-dark-bg">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Air Conditioning Repair Service by <span>Mad mechanic</span></h2>
+                    <p>Comprehensive cooling solutions tailored to your specific needs.</p>
                 </div>
-                <!-- Service 2 -->
-                <div class="service-card">
-                    <div class="service-icon"><i class="ri-home-gear-line"></i></div>
-                    <h3>Installation</h3>
-                    <p>Professional setup of central, split, and window AC units with warranty.</p>
-                    <a href="#contact" class="learn-more">Get Quote <i class="ri-add-line"></i></a>
+                <div class="services-grid" id="servicesGrid">
+                    <!-- Service 01 -->
+                    <div class="service-v2-card">
+                        <div class="svc-number">01.</div>
+                        <div class="svc-icon"><i class="ri-shield-flash-line"></i></div>
+                        <h3>A/C system maintenance</h3>
+                    </div>
+                    <!-- Service 02 -->
+                    <div class="service-v2-card">
+                        <div class="svc-number">02.</div>
+                        <div class="svc-icon"><i class="ri-tools-line"></i></div>
+                        <h3>A/C system repair</h3>
+                    </div>
+                    <!-- Service 03 -->
+                    <div class="service-v2-card">
+                        <div class="svc-number">03.</div>
+                        <div class="svc-icon"><i class="ri-home-gear-line"></i></div>
+                        <h3>AC installation</h3>
+                    </div>
+                    <!-- Service 04 -->
+                    <div class="service-v2-card">
+                        <div class="svc-number">04.</div>
+                        <div class="svc-icon"><i class="ri-filter-line"></i></div>
+                        <h3>A/C filter replacement</h3>
+                    </div>
+                    <!-- Service 05 -->
+                    <div class="service-v2-card">
+                        <div class="svc-number">05.</div>
+                        <div class="svc-icon"><i class="ri-settings-4-line"></i></div>
+                        <h3>A/C installation</h3>
+                    </div>
+                    <!-- Service 06 -->
+                    <div class="service-v2-card">
+                        <div class="svc-number">06.</div>
+                        <div class="svc-icon"><i class="ri-heart-pulse-line"></i></div>
+                        <h3>A/C preventive maintenance</h3>
+                    </div>
+                    <!-- Service 07 -->
+                    <div class="service-v2-card">
+                        <div class="svc-number">07.</div>
+                        <div class="svc-icon"><i class="ri-customer-service-2-line"></i></div>
+                        <h3>A/C services</h3>
+                    </div>
+                    <!-- Service 08 -->
+                    <div class="service-v2-card">
+                        <div class="svc-number">08.</div>
+                        <div class="svc-icon"><i class="ri-delete-bin-7-line"></i></div>
+                        <h3>A/C system dismantlement</h3>
+                    </div>
+
+                    <!-- Extra Services (Hidden by default) -->
+                    <div class="service-v2-card extra-svc" style="display: none;">
+                        <div class="svc-number">09.</div>
+                        <div class="svc-icon"><i class="ri-mist-line"></i></div>
+                        <h3>Cleaning</h3>
+                    </div>
+                    <div class="service-v2-card extra-svc" style="display: none;">
+                        <div class="svc-number">10.</div>
+                        <div class="svc-icon"><i class="ri-fire-line"></i></div>
+                        <h3>Heating</h3>
+                    </div>
+                    <div class="service-v2-card extra-svc" style="display: none;">
+                        <div class="svc-number">11.</div>
+                        <div class="svc-icon"><i class="ri-temp-hot-line"></i></div>
+                        <h3>Heating system maintenance</h3>
+                    </div>
+                    <div class="service-v2-card extra-svc" style="display: none;">
+                        <div class="svc-number">12.</div>
+                        <div class="svc-icon"><i class="ri-hammer-line"></i></div>
+                        <h3>Heating system repair</h3>
+                    </div>
+                    <div class="service-v2-card extra-svc" style="display: none;">
+                        <div class="svc-number">13.</div>
+                        <div class="svc-icon"><i class="ri-windy-line"></i></div>
+                        <h3>HVAC repair</h3>
+                    </div>
+                    <div class="service-v2-card extra-svc" style="display: none;">
+                        <div class="svc-number">14.</div>
+                        <div class="svc-icon"><i class="ri-gas-fill"></i></div>
+                        <h3>HVAC system repair</h3>
+                    </div>
+                    <div class="service-v2-card extra-svc" style="display: none;">
+                        <div class="svc-number">15.</div>
+                        <div class="svc-icon"><i class="ri-tools-fill"></i></div>
+                        <h3>Installation</h3>
+                    </div>
+                    <div class="service-v2-card extra-svc" style="display: none;">
+                        <div class="svc-number">16.</div>
+                        <div class="svc-icon"><i class="ri-calendar-event-line"></i></div>
+                        <h3>Online air conditioner booking</h3>
+                    </div>
+                    <div class="service-v2-card extra-svc" style="display: none;">
+                        <div class="svc-number">17.</div>
+                        <div class="svc-icon"><i class="ri-archive-drawer-line"></i></div>
+                        <h3>Repairs and maintenance</h3>
+                    </div>
+                    <div class="service-v2-card extra-svc" style="display: none;">
+                        <div class="svc-number">18.</div>
+                        <div class="svc-icon"><i class="ri-home-4-line"></i></div>
+                        <h3>Residential A/C</h3>
+                    </div>
+                    <div class="service-v2-card extra-svc" style="display: none;">
+                        <div class="svc-number">19.</div>
+                        <div class="svc-icon"><i class="ri-dashboard-3-line"></i></div>
+                        <h3>Thermostat installation</h3>
+                    </div>
                 </div>
-                <!-- Service 3 -->
-                <div class="service-card">
-                    <div class="service-icon"><i class="ri-shield-check-line"></i></div>
-                    <h3>Annual Maintenance</h3>
-                    <p>Regular checkups to ensure longevity and energy efficiency.</p>
-                    <a href="#contact" class="learn-more">Schedule <i class="ri-add-line"></i></a>
-                </div>
-                <!-- Service 4 -->
-                <div class="service-card">
-                    <div class="service-icon"><i class="ri-windy-line"></i></div>
-                    <h3>Duct Cleaning</h3>
-                    <p>Improve air quality and system performance with professional cleaning.</p>
-                    <a href="#contact" class="learn-more">Clean Air <i class="ri-add-line"></i></a>
-                </div>
-                <!-- Service 5 -->
-                <div class="service-card">
-                    <div class="service-icon"><i class="ri-flashlight-line"></i></div>
-                    <h3>Energy Optimization</h3>
-                    <p>Update your system for maximum cooling with minimum power consumption.</p>
-                    <a href="#contact" class="learn-more">Save Now <i class="ri-add-line"></i></a>
-                </div>
-                <!-- Service 6 -->
-                <div class="service-card">
-                    <div class="service-icon"><i class="ri-timer-flash-line"></i></div>
-                    <h3>Emergency Call</h3>
-                    <p>24/7 rapid response for critical air conditioning failures.</p>
-                    <a href="#contact" class="learn-more">Call Fast <i class="ri-add-line"></i></a>
+
+                <div class="services-footer">
+                    <button id="showMoreSvc" class="btn btn-light-outline">Show More <i
+                            class="ri-arrow-down-s-line"></i></button>
                 </div>
             </div>
         </div>
@@ -138,128 +240,240 @@
             <div class="about-content">
                 <span class="sub-title">Why Mad Mechanic?</span>
                 <h2>Trusted by Over <span>2,000+</span> Customers</h2>
-                <p>We pride ourselves on providing transparent, high-quality, and affordable cooling services. Our team of certified technicians is dedicated to ensuring your comfort all year round.</p>
-                
+                <p>We pride ourselves on providing transparent, high-quality, and affordable cooling services. Our team
+                    of certified technicians is dedicated to ensuring your comfort all year round.</p>
+
                 <ul class="features-list">
                     <li><i class="ri-checkbox-circle-fill"></i> Certified & Licensed Technicians</li>
                     <li><i class="ri-checkbox-circle-fill"></i> Upfront Transparent Pricing</li>
                     <li><i class="ri-checkbox-circle-fill"></i> Genuine Spare Parts Only</li>
                     <li><i class="ri-checkbox-circle-fill"></i> Satisfaction Guaranteed Warranty</li>
                 </ul>
-                
+
                 <a href="#contact" class="btn btn-primary">Learn More About Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Numbers Section -->
+    <section class="success-numbers">
+        <div class="container">
+            <div class="success-header">
+                <span class="sub-title"><i class="ri-star-smile-fill"
+                        style="color:var(--accent); margin-right:5px;"></i> Trusted by our customers</span>
+                <h2>Proven Success in <span>Numbers</span></h2>
+            </div>
+            <div class="numbers-grid">
+                <div class="number-card">
+                    <div class="num-wrapper">
+                        <h3 class="counter" data-target="19">0</h3><span class="plus">+</span>
+                    </div>
+                    <p>Services Offered</p>
+                </div>
+                <div class="number-card">
+                    <div class="num-wrapper">
+                        <h3 class="counter-float" data-target="4.8">0.0</h3><span class="plus"><i class="ri-star-fill"
+                                style="color:#000000; font-size:2rem;"></i></span>
+                    </div>
+                    <p>20 Customer Reviews</p>
+                </div>
+                <div class="number-card">
+                    <div class="num-wrapper">
+                        <h3 class="counter" data-target="600">0</h3><span class="plus">+</span>
+                    </div>
+                    <p>Happy Customers</p>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- Reviews Section -->
     <section id="reviews" class="reviews">
-        <div class="container">
-            <div class="section-header">
-                <h2>What Our <span>Clients</span> Say</h2>
-                <div class="stars-group">
-                    <i class="ri-star-fill"></i>
-                    <i class="ri-star-fill"></i>
-                    <i class="ri-star-fill"></i>
-                    <i class="ri-star-fill"></i>
-                    <i class="ri-star-fill"></i>
-                    <span>(4.9/5 Average Rating)</span>
+        <div class="container reviews-grid-main">
+            <!-- Left Side: Header & Rating -->
+            <div class="reviews-left">
+                <h2>Why customers love Mad <span class="break-word">mechanic</span></h2>
+                <div class="reviews-rating">
+                    <p><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Google_Favicon_2025.svg/120px-Google_Favicon_2025.svg.png"
+                            alt="G" style="width: 20px; vertical-align: middle; margin-right: 8px;"> 20+ Users rated us
+                        <span>4.8</span> out of 5.
+                    </p>
                 </div>
-            </div>
-            
-            <!-- Review Track 1: Right to Left -->
-            <div class="reviews-marquee track-left">
-                <div class="marquee-content">
-                    <!-- POONAM SHARMA -->
-                    <div class="review-card">
-                        <div class="stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div>
-                        <p>"good sarvice and fast quick service nice work god bless you all team👍🏻👍👍"</p>
-                        <div class="reviewer-name">POONAM SHARMA</div>
-                    </div>
-                    <!-- Akash KAUSHIK -->
-                    <div class="review-card">
-                        <div class="stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div>
-                        <p>"I have taken the service from mad mechanics and it’s best as the price is relevant and service is too good ."</p>
-                        <div class="reviewer-name">Akash KAUSHIK</div>
-                    </div>
-                    <!-- Amit Rajput -->
-                    <div class="review-card">
-                        <div class="stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div>
-                        <p>"Excellent Service Too Much Customers satisfaction..👌"</p>
-                        <div class="reviewer-name">Amit Rajput</div>
-                    </div>
-                    <!-- Rishikesh Yadavji -->
-                    <div class="review-card">
-                        <div class="stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div>
-                        <p>"Best service full on high"</p>
-                        <div class="reviewer-name">Rishikesh Yadavji</div>
-                    </div>
-                    <!-- Duplicates for seamless loop -->
-                    <div class="review-card">
-                        <div class="stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div>
-                        <p>"good sarvice and fast quick service nice work god bless you all team👍🏻👍👍"</p>
-                        <div class="reviewer-name">POONAM SHARMA</div>
-                    </div>
-                    <div class="review-card">
-                        <div class="stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div>
-                        <p>"I have taken the service from mad mechanics and it’s best as the price is relevant and service is too good ."</p>
-                        <div class="reviewer-name">Akash KAUSHIK</div>
-                    </div>
+                <div class="avatar-stack">
+                    <img src="https://i.pravatar.cc/150?u=1" alt="User">
+                    <img src="https://i.pravatar.cc/150?u=2" alt="User">
+                    <img src="https://i.pravatar.cc/150?u=3" alt="User">
+                    <img src="https://i.pravatar.cc/150?u=4" alt="User">
+                    <img src="https://i.pravatar.cc/150?u=5" alt="User">
+                    <img src="https://i.pravatar.cc/150?u=6" alt="User">
                 </div>
             </div>
 
-            <!-- Review Track 2: Left to Right -->
-            <div class="reviews-marquee track-right">
-                <div class="marquee-content">
-                    <!-- Vikash Kumar -->
-                    <div class="review-card">
-                        <div class="stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div>
-                        <p>"Best rate Best service 😊😊"</p>
-                        <div class="reviewer-name">Vikash Kumar</div>
-                    </div>
-                    <!-- Kishu Yadav -->
-                    <div class="review-card">
-                        <div class="stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div>
-                        <p>"Your service is so satisfied 🥰🥰🥰🥰🥰🥰"</p>
-                        <div class="reviewer-name">Kishu Yadav</div>
-                    </div>
-                    <!-- Omprakash -->
-                    <div class="review-card">
-                        <div class="stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div>
-                        <p>"I had good experience with mad mechanic"</p>
-                        <div class="reviewer-name">Omprakash</div>
-                    </div>
-                    <!-- Sahil Rajput -->
-                    <div class="review-card">
-                        <div class="stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div>
-                        <p>"Tecnician ho to mad mechanic jaisa"</p>
-                        <div class="reviewer-name">Sahil Rajput</div>
-                    </div>
-                    <!-- Tarun Kumar -->
-                    <div class="review-card">
-                        <div class="stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div>
-                        <p>"Good experience good behaviour"</p>
-                        <div class="reviewer-name">Tarun Kumar</div>
-                    </div>
-                    <!-- narender tiwari -->
-                    <div class="review-card">
-                        <div class="stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div>
-                        <p>"Good work"</p>
-                        <div class="reviewer-name">narender tiwari</div>
-                    </div>
-                    <!-- Duplicates for seamless loop -->
-                    <div class="review-card">
-                        <div class="stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div>
-                        <p>"Best rate Best service 😊😊"</p>
-                        <div class="reviewer-name">Vikash Kumar</div>
-                    </div>
-                    <div class="review-card">
-                        <div class="stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div>
-                        <p>"Your service is so satisfied 🥰🥰🥰🥰🥰🥰"</p>
-                        <div class="reviewer-name">Kishu Yadav</div>
+            <!-- Right Side: Slider -->
+            <div class="reviews-right">
+                <button class="slider-btn prev" id="prevBtn"><i class="ri-arrow-left-s-line"></i></button>
+
+                <div class="slider-container">
+                    <div class="slider-track" id="sliderTrack">
+                        <!-- Card 1 -->
+                        <div class="review-card-google">
+                            <div class="card-header">
+                                <div class="user-img" style="background-color: #5c6bc0;">U</div>
+                                <div class="user-meta">
+                                    <h4>Uttam K.</h4>
+                                    <span>3 months ago</span>
+                                </div>
+                            </div>
+                            <div class="card-content">
+                                <p>Ok</p>
+                            </div>
+                            <div class="card-footer">
+                                <div class="stars-small">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Google_Favicon_2025.svg/120px-Google_Favicon_2025.svg.png"
+                                    alt="Google" class="google-icon">
+                            </div>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="review-card-google">
+                            <div class="card-header">
+                                <div class="user-img"><img src="https://i.pravatar.cc/150?u=vikash" alt="Vikash"></div>
+                                <div class="user-meta">
+                                    <h4>Vikash K.</h4>
+                                    <span>3 months ago</span>
+                                </div>
+                            </div>
+                            <div class="card-content">
+                                <p>Best rate Best service 😊😊</p>
+                            </div>
+                            <div class="card-footer">
+                                <div class="stars-small">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Google_Favicon_2025.svg/120px-Google_Favicon_2025.svg.png"
+                                    alt="Google" class="google-icon">
+                            </div>
+                        </div>
+                        <!-- Card 3 -->
+                        <div class="review-card-google">
+                            <div class="card-header">
+                                <div class="user-img" style="background-color: #f4511e;">P</div>
+                                <div class="user-meta">
+                                    <h4>Poonam S.</h4>
+                                    <span>2 months ago</span>
+                                </div>
+                            </div>
+                            <div class="card-content">
+                                <p>good sarvice and fast quick service nice work god bless you all team👍🏻👍👍</p>
+                            </div>
+                            <div class="card-footer">
+                                <div class="stars-small">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Google_Favicon_2025.svg/120px-Google_Favicon_2025.svg.png"
+                                    alt="Google" class="google-icon">
+                            </div>
+                        </div>
+                        <!-- Card 4 -->
+                        <div class="review-card-google">
+                            <div class="card-header">
+                                <div class="user-img" style="background-color: #00acc1;">A</div>
+                                <div class="user-meta">
+                                    <h4>Akash K.</h4>
+                                    <span>4 months ago</span>
+                                </div>
+                            </div>
+                            <div class="card-content">
+                                <p>I have taken the service from mad mechanics and it’s best as the price is relevant
+                                    and service is too good .</p>
+                            </div>
+                            <div class="card-footer">
+                                <div class="stars-small">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Google_Favicon_2025.svg/120px-Google_Favicon_2025.svg.png"
+                                    alt="Google" class="google-icon">
+                            </div>
+                        </div>
+                        <!-- Card 5 -->
+                        <div class="review-card-google">
+                            <div class="card-header">
+                                <div class="user-img" style="background-color: #7cb342;">R</div>
+                                <div class="user-meta">
+                                    <h4>Rishikesh Y.</h4>
+                                    <span>1 month ago</span>
+                                </div>
+                            </div>
+                            <div class="card-content">
+                                <p>Best service full on high</p>
+                            </div>
+                            <div class="card-footer">
+                                <div class="stars-small">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Google_Favicon_2025.svg/120px-Google_Favicon_2025.svg.png"
+                                    alt="Google" class="google-icon">
+                            </div>
+                        </div>
+                        <!-- Card 6 -->
+                        <div class="review-card-google">
+                            <div class="card-header">
+                                <div class="user-img" style="background-color: #fb8c00;">S</div>
+                                <div class="user-meta">
+                                    <h4>Sahil R.</h4>
+                                    <span>5 months ago</span>
+                                </div>
+                            </div>
+                            <div class="card-content">
+                                <p>Tecnician ho to mad mechanic jaisa</p>
+                            </div>
+                            <div class="card-footer">
+                                <div class="stars-small">
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                    <i class="ri-star-fill"></i>
+                                </div>
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Google_Favicon_2025.svg/120px-Google_Favicon_2025.svg.png"
+                                    alt="Google" class="google-icon">
+                            </div>
+                        </div>
                     </div>
                 </div>
+
+                <button class="slider-btn next" id="nextBtn"><i class="ri-arrow-right-s-line"></i></button>
             </div>
+        </div>
+
+        <div class="slider-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
         </div>
     </section>
 
@@ -270,7 +484,7 @@
                 <div class="contact-info">
                     <h2>Ready to <span>Cool Down?</span></h2>
                     <p>Fill out the form and our team will get back to you in less than 30 minutes.</p>
-                    
+
                     <div class="info-items">
                         <div class="info-item">
                             <i class="ri-map-pin-2-fill"></i>
@@ -295,7 +509,7 @@
                         </div>
                     </div>
                 </div>
-                
+
                 <form class="contact-form">
                     <div class="form-group">
                         <label>Your Name</label>
@@ -318,7 +532,8 @@
                         <label>Message</label>
                         <textarea placeholder="Tell us about your issue..."></textarea>
                     </div>
-                    <button type="submit" class="btn btn-primary btn-block">Send Request <i class="ri-send-plane-fill"></i></button>
+                    <button type="submit" class="btn btn-primary btn-block">Send Request <i
+                            class="ri-send-plane-fill"></i></button>
                 </form>
             </div>
         </div>
@@ -328,13 +543,8 @@
     <section class="map-section" style="padding-bottom: 100px;">
         <div class="container">
             <div class="map-wrapper" style="border-radius: 30px; overflow: hidden; box-shadow: var(--shadow-lg);">
-                <iframe 
-                    src="https://maps.google.com/maps?q=28.8402326,77.0752236&t=&z=17&ie=UTF8&iwloc=&output=embed" 
-                    width="100%" 
-                    height="450" 
-                    style="border:0; display: block;" 
-                    allowfullscreen="" 
-                    loading="lazy">
+                <iframe src="https://maps.google.com/maps?q=28.8402326,77.0752236&t=&z=17&ie=UTF8&iwloc=&output=embed"
+                    width="100%" height="450" style="border:0; display: block;" allowfullscreen="" loading="lazy">
                 </iframe>
             </div>
         </div>
@@ -381,4 +591,5 @@
     </div>
 
 </body>
+
 </html>
